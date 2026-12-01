@@ -1,0 +1,1 @@
+- The Hospital Management System (HMS) is developed collaboratively across two teams operating out of a single monorepo repository. The solution leverages Docker Compose for multi-container development and deployment parity.
